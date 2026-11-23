@@ -49,6 +49,14 @@
         <p>GitHub Pages aloja esta página y registra la dirección IP de las visitas por motivos de seguridad.</p>
       </section>
 
+      <section aria-labelledby="google-calendar">
+        <h2 id="google-calendar">Google Calendar</h2>
+        <p>La sincronización con Google Calendar es opcional. Se activa en <strong>Ajustes → Calendario → Google Calendar</strong>. Si la autorizas, LEXOL recibe de Google el identificador y el correo verificado de la cuenta que conectas. Consulta los nombres e identificadores de tus calendarios para localizar el calendario que LEXOL crea y evitar duplicados. También consulta los eventos de ese calendario para comprobar el estado de las copias y mantenerlas actualizadas.</p>
+        <p>Al sincronizar, LEXOL envía a Google el nombre y la zona horaria del calendario, los títulos y códigos de los turnos, sus fechas y horas, y las fechas de vacaciones. Si configuras una ubicación, la envía con los turnos y las horas extra. LEXOL crea, actualiza o retira los eventos que ha exportado según los cambios en tu calendario de LEXOL.</p>
+        <p>Para mantener la conexión, LEXOL guarda en Supabase el identificador y el correo de la cuenta, las preferencias de sincronización, los identificadores del calendario y de los eventos exportados, y la credencial de renovación cifrada. LEXOL usa los datos de Google que recibe esta integración exclusivamente para ofrecer la sincronización que autorizas, de acuerdo con la <a href="https://developers.google.com/terms/api-services-user-data-policy#limited-use">Política de Datos de Usuario de los Servicios de API de Google, incluidos sus requisitos de Uso Limitado</a>.</p>
+        <p>Puedes detener la sincronización en <strong>Ajustes → Calendario → Google Calendar → Desconectar</strong>. LEXOL elimina de su base de datos los datos de vinculación, incluida la credencial de renovación, las preferencias y las referencias a los eventos. Los eventos ya exportados permanecen en Google Calendar y puedes gestionarlos allí. Puedes retirar el permiso de LEXOL desde las conexiones de tu cuenta de Google.</p>
+      </section>
+
       <section>
         <h2>Conservación y eliminación</h2>
         <p>Guardamos los PDF de trabajo y sus datos de procedencia para comprobar su origen y sus versiones. Con el temporizador activo, los mensajes dejan de estar disponibles a las 12 o 24 horas desde el envío y se retiran de la base activa en la siguiente limpieza. Las copias de respaldo siguen su propio ciclo.</p>
