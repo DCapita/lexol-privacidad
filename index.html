@@ -26,9 +26,10 @@
 <body>
   <main>
     <header>
-      <p class="updated">Última actualización · 20 de noviembre de 2026</p>
+      <p class="updated">Última actualización · 30 de noviembre de 2026</p>
       <h1>Política de privacidad de LEXOL</h1>
       <p>LEXOL es una app para que los compañeros del Centro de Control de Sevilla (LECS) consulten sus turnos, se organicen y se comuniquen. El responsable del tratamiento es Daniel Capita Merino. Puedes contactar con él en <a href="mailto:dcapita@outlook.com">dcapita@outlook.com</a>.</p>
+      <p><a href="#eliminar-cuenta">Solicitar la eliminación de mi cuenta de LEXOL</a></p>
     </header>
 
     <article>
@@ -45,7 +46,8 @@
       <section>
         <h2>Quién puede verlos</h2>
         <p>Los miembros activos pueden consultar el directorio y los Colorines publicados. El acceso al resto del contenido depende del equipo, la audiencia y los permisos de cada cuenta.</p>
-        <p>Supabase gestiona el acceso y aloja la base de datos y los archivos. Su región principal para LEXOL está en Londres, Reino Unido. Gmail recibe los PDF operativos en el buzón de LEXOL. Apple envía las notificaciones y procesa las aportaciones voluntarias. Si activas la exportación a Calendario de Apple, puedes consultar allí los turnos exportados.</p>
+        <p>Supabase gestiona el acceso y aloja la base de datos y los archivos. Su región principal para LEXOL está en Londres, Reino Unido. Gmail recibe los PDF operativos en el buzón de LEXOL.</p>
+        <p>En iPhone, Apple envía las notificaciones y procesa las aportaciones voluntarias. En Android, LEXOL utiliza Firebase Cloud Messaging de Google para entregar los avisos. Para ello, LEXOL registra en Supabase el identificador de instalación y el token de notificaciones asociados a tu cuenta. Google Play procesa las aportaciones voluntarias y LEXOL comprueba la confirmación de compra. Si activas la exportación al calendario del dispositivo, puedes consultar allí tus turnos. En Android, LEXOL solicita permiso para leer y escribir en el calendario del dispositivo y mantiene los eventos que copia en un calendario propio.</p>
         <p>GitHub Pages aloja esta página y registra la dirección IP de las visitas por motivos de seguridad.</p>
       </section>
 
@@ -57,10 +59,12 @@
         <p>Puedes detener la sincronización en <strong>Ajustes → Calendario → Google Calendar → Desconectar</strong>. LEXOL elimina de su base de datos los datos de vinculación, incluida la credencial de renovación, las preferencias y las referencias a los eventos. Los eventos ya exportados permanecen en Google Calendar y puedes gestionarlos allí. Puedes retirar el permiso de LEXOL desde las conexiones de tu cuenta de Google.</p>
       </section>
 
-      <section>
-        <h2>Conservación y eliminación</h2>
-        <p>Guardamos los PDF de trabajo y sus datos de procedencia para comprobar su origen y sus versiones. Con el temporizador activo, los mensajes dejan de estar disponibles a las 12 o 24 horas desde el envío y se retiran de la base activa en la siguiente limpieza. Las copias de respaldo siguen su propio ciclo.</p>
-        <p>Puedes solicitar el borrado de tu cuenta en <strong>Ajustes → Cuenta y privacidad → Eliminar mi cuenta</strong>. Si tus datos aparecen en un documento compartido, puedes pedir su revisión por correo. Puedes gestionar los eventos y archivos exportados en la aplicación, cuenta o servicio de destino.</p>
+      <section aria-labelledby="eliminar-cuenta">
+        <h2 id="eliminar-cuenta">Eliminar tu cuenta de LEXOL y sus datos</h2>
+        <p>La solicitud comprende tu cuenta, tu perfil, tus publicaciones y comentarios, tu foto de perfil, los adjuntos de tus publicaciones y los PDF personales de CAP.</p>
+        <p>Puedes solicitar el borrado de tu cuenta en <strong>Ajustes → Cuenta y privacidad → Eliminar mi cuenta</strong>. También puedes solicitar la eliminación sin abrir la app. Escribe a <a href="mailto:dcapita@outlook.com?subject=Eliminar%20mi%20cuenta%20de%20LEXOL">dcapita@outlook.com</a> e indica el correo asociado a tu cuenta para que podamos identificarla.</p>
+        <p>Guardamos los PDF de trabajo compartidos y sus datos de procedencia para comprobar su origen y sus versiones. Con el temporizador activo, los mensajes dejan de estar disponibles a las 12 o 24 horas desde el envío y se retiran de la base activa en la siguiente limpieza. Las copias de respaldo siguen su propio ciclo.</p>
+        <p>Si tus datos aparecen en un documento compartido, puedes pedir su revisión por correo. Puedes gestionar los eventos y archivos exportados en la aplicación, cuenta o servicio de destino.</p>
       </section>
 
       <section>
