@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0c2945">
+  <title>Instalar LEXOL</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
+      background: #f3f6fa;
+      color: #152638;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body, h1, h2, p { margin: 0; }
+    .wrap { width: min(calc(100% - 2rem), 53rem); margin-inline: auto; }
+    header { background: #fff; border-bottom: 1px solid #dce5ef; }
+    .brand { display: flex; align-items: center; gap: .55rem; min-height: 4rem; color: #07335a; font-size: 1.25rem; font-weight: 800; letter-spacing: .08em; }
+    .brand svg { width: 2rem; height: 2rem; flex: none; }
+    .intro { padding-block: clamp(2rem, 6vw, 4rem); background: #0c2945; color: white; }
+    h1 { font-size: clamp(2.25rem, 7vw, 3.75rem); line-height: 1.05; letter-spacing: -.045em; }
+    .intro p { margin-top: .75rem; color: #e4edf7; font-size: 1.1rem; }
+    .platforms { display: grid; gap: 1rem; padding-top: 1.5rem; }
+    .platform { background: #fff; border: 1px solid #dce5ef; border-radius: 1.15rem; padding: 1.5rem; }
+    h2 { font-size: 1.45rem; letter-spacing: -.025em; color: #0c2945; }
+    .status { margin-top: .35rem; color: #445b6f; }
+    .testing { margin-top: 1rem; border-top: 1px solid #dce5ef; padding-top: .85rem; font-size: .95rem; }
+    a { color: #0b5087; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #0b5087; outline-offset: .2em; }
+    .testing a, footer a { display: inline-block; padding-block: .65rem; }
+    footer { padding-block: 1rem 2rem; font-size: .95rem; }
+    @media (min-width: 38rem) { .platforms { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <svg viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor">
+          <circle cx="18" cy="18" r="15" stroke-width="2.3"/>
+          <circle cx="18" cy="18" r="7.5" stroke-width="1.8" opacity=".55"/>
+          <path d="M18 18 28 8" stroke-width="2.3" stroke-linecap="round"/>
+        </g>
+        <circle cx="12" cy="13.8" r="2.4" fill="#087f9b"/>
+        <circle cx="18" cy="18" r="1.9" fill="currentColor"/>
+      </svg>
+      LEXOL
+    </div>
+  </header>
+  <main>
+    <div class="intro">
+      <div class="wrap">
+        <h1>Instalar LEXOL</h1>
+        <p>Descarga para los compañeros del centro.</p>
+      </div>
+    </div>
+    <div class="wrap platforms">
+      <section class="platform" aria-labelledby="iphone">
+        <h2 id="iphone">iPhone</h2>
+        <p class="status">Pendiente de disponibilidad en el App Store.</p>
+      </section>
+      <section class="platform" aria-labelledby="android">
+        <h2 id="android">Android</h2>
+        <p class="status">Próximamente para compañeros.</p>
+        <div class="testing">
+          <p>Si ya participas en la prueba interna, abre la ficha con la cuenta de Google que usaste para unirte.</p>
+          <a href="https://play.google.com/store/apps/details?id=app.lexol.android">Abrir Google Play</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><a href="../">Política de privacidad</a></footer>
+</body>
+</html>
