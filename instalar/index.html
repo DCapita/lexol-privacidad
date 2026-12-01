@@ -28,10 +28,12 @@
     .platform { background: #fff; border: 1px solid #dce5ef; border-radius: 1.15rem; padding: 1.5rem; }
     h2 { font-size: 1.45rem; letter-spacing: -.025em; color: #0c2945; }
     .status { margin-top: .35rem; color: #445b6f; }
-    .testing { margin-top: 1rem; border-top: 1px solid #dce5ef; padding-top: .85rem; font-size: .95rem; }
+    .steps { margin: .75rem 0 1rem; padding-left: 1.6rem; }
+    .steps li::marker { font-weight: 700; }
+    .steps a { display: inline-block; padding-block: .6rem; }
     a { color: #0b5087; text-underline-offset: .2em; }
     a:focus-visible { outline: 3px solid #0b5087; outline-offset: .2em; }
-    .testing a, footer a { display: inline-block; padding-block: .65rem; }
+    footer a { display: inline-block; padding-block: .65rem; }
     footer { padding-block: 1rem 2rem; font-size: .95rem; }
     @media (min-width: 38rem) { .platforms { grid-template-columns: 1fr 1fr; } }
   </style>
@@ -65,13 +67,14 @@
       </section>
       <section class="platform" aria-labelledby="android">
         <h2 id="android">Android</h2>
-        <p class="status">Ya puedes unirte al grupo de la prueba cerrada con la misma cuenta que usas en Google Play.</p>
-        <p><a href="https://groups.google.com/g/lexol-android">Unirme al grupo de Android</a></p>
-        <p class="status">Cuando Google Play active la prueba, vuelve a esta página para instalar LEXOL. Después podrás solicitar acceso al centro desde la app.</p>
-        <div class="testing">
-          <p>Si ya participas en la prueba interna, abre la ficha con la cuenta de Google que usaste para unirte.</p>
-          <a href="https://play.google.com/store/apps/details?id=app.lexol.android">Abrir Google Play</a>
-        </div>
+        <p class="status">La prueba cerrada está disponible en España. Usa la misma cuenta de Google Play en los tres pasos.</p>
+        <ol class="steps">
+          <li><a href="https://groups.google.com/g/lexol-android">Unirme al grupo de LEXOL</a></li>
+          <li><a href="https://play.google.com/apps/testing/app.lexol.android">Aceptar la invitación a la prueba</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=app.lexol.android">Instalar LEXOL desde Google Play</a></li>
+        </ol>
+        <p class="status">Vuelve a esta página después de cada paso. Si ya participas en la prueba, puedes ir directamente al paso 3.</p>
+        <p class="status">Al abrir LEXOL, pulsa «Crear cuenta» para solicitar acceso al centro. Un administrador revisará tu solicitud.</p>
       </section>
     </div>
   </main>
