@@ -26,11 +26,12 @@
     .intro p { margin-top: .75rem; color: #e4edf7; font-size: 1.1rem; }
     .platforms { display: grid; gap: 1rem; padding-top: 1.5rem; }
     .platform { background: #fff; border: 1px solid #dce5ef; border-radius: 1.15rem; padding: 1.5rem; }
+    .access { grid-column: 1 / -1; }
     h2 { font-size: 1.45rem; letter-spacing: -.025em; color: #0c2945; }
     .status { margin-top: .35rem; color: #445b6f; }
     .steps { margin: .75rem 0 1rem; padding-left: 1.6rem; }
     .steps li::marker { font-weight: 700; }
-    .steps a { display: inline-block; padding-block: .6rem; }
+    .download, .steps a { display: inline-block; min-height: 2.75rem; padding-block: .6rem; }
     a { color: #0b5087; text-underline-offset: .2em; }
     a:focus-visible { outline: 3px solid #0b5087; outline-offset: .2em; }
     footer a { display: inline-block; padding-block: .65rem; }
@@ -63,7 +64,7 @@
     <div class="wrap platforms">
       <section class="platform" aria-labelledby="iphone">
         <h2 id="iphone">iPhone</h2>
-        <p class="status">Pendiente de disponibilidad en el App Store.</p>
+        <a class="download" href="https://apps.apple.com/es/app/lexol/id6836850666">Descargar LEXOL en el App Store</a>
       </section>
       <section class="platform" aria-labelledby="android">
         <h2 id="android">Android</h2>
@@ -74,7 +75,10 @@
           <li><a href="https://play.google.com/store/apps/details?id=app.lexol.android">Instalar LEXOL desde Google Play</a></li>
         </ol>
         <p class="status">Vuelve a esta página después de cada paso. Si ya participas en la prueba, puedes ir directamente al paso 3.</p>
-        <p class="status">Al abrir LEXOL, pulsa «Crear cuenta» para solicitar acceso al centro. Un administrador revisará tu solicitud.</p>
+      </section>
+      <section class="platform access" aria-labelledby="acceso">
+        <h2 id="acceso">Primer acceso</h2>
+        <p class="status">Abre LEXOL, pulsa «Crear cuenta» y confirma tu correo. En «Solicita tu acceso», escribe el código que has recibido en el campo «Código» y pulsa «Enviar solicitud». Un administrador revisará tu solicitud.</p>
       </section>
     </div>
   </main>
