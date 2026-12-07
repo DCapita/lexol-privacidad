@@ -31,6 +31,8 @@
     .status { margin-top: .35rem; color: #445b6f; }
     .steps { margin: .75rem 0 1rem; padding-left: 1.6rem; }
     .steps li::marker { font-weight: 700; }
+    .steps summary { width: fit-content; padding-block: .6rem; cursor: pointer; }
+    .email-address { overflow-wrap: anywhere; }
     .download, .steps a { display: inline-block; min-height: 2.75rem; padding-block: .6rem; }
     a { color: #0b5087; text-underline-offset: .2em; }
     a:focus-visible { outline: 3px solid #0b5087; outline-offset: .2em; }
@@ -70,7 +72,14 @@
         <h2 id="android">Android</h2>
         <p class="status">La prueba cerrada está disponible en España. Usa la misma cuenta de Google Play en los tres pasos.</p>
         <ol class="steps">
-          <li><a href="https://groups.google.com/g/lexol-android">Unirme al grupo de LEXOL</a></li>
+          <li>
+            <a href="mailto:lexol-android%2Bsubscribe@googlegroups.com?subject=Alta%20en%20LEXOL&amp;body=Quiero%20unirme%20al%20grupo%20de%20LEXOL.">Unirme al grupo por correo</a>
+            <p>Comprueba que envías el mensaje desde la cuenta que usas en Google Play. Pulsa «Enviar» y responde al correo de confirmación de Grupos de Google antes de continuar.</p>
+            <details>
+              <summary>Si no se abre el correo</summary>
+              <p>Envía un mensaje a <span class="email-address">lexol-android+subscribe@googlegroups.com</span> desde esa misma cuenta.</p>
+            </details>
+          </li>
           <li><a href="https://play.google.com/apps/testing/app.lexol.android">Aceptar la invitación a la prueba</a></li>
           <li><a href="https://play.google.com/store/apps/details?id=app.lexol.android">Instalar LEXOL desde Google Play</a></li>
         </ol>
