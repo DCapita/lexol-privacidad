@@ -16,7 +16,7 @@
       color: #152638;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    body, h1, h2, p { margin: 0; }
+    body, h1, h2, h3, p { margin: 0; }
     .wrap { width: min(calc(100% - 2rem), 53rem); margin-inline: auto; }
     header { background: #fff; border-bottom: 1px solid #dce5ef; }
     .brand { display: flex; align-items: center; gap: .55rem; min-height: 4rem; color: #07335a; font-size: 1.25rem; font-weight: 800; letter-spacing: .08em; }
@@ -24,21 +24,28 @@
     .intro { padding-block: clamp(2rem, 6vw, 4rem); background: #0c2945; color: white; }
     h1 { font-size: clamp(2.25rem, 7vw, 3.75rem); line-height: 1.05; letter-spacing: -.045em; }
     .intro p { margin-top: .75rem; color: #e4edf7; font-size: 1.1rem; }
+    .guide-links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: .75rem; }
+    .guide-links a { display: inline-block; padding-block: .65rem; color: white; }
+    .guide-links a:focus-visible { outline-color: white; }
     .platforms { display: grid; gap: 1rem; padding-top: 1.5rem; }
-    .platform { background: #fff; border: 1px solid #dce5ef; border-radius: 1.15rem; padding: 1.5rem; }
-    .access { grid-column: 1 / -1; }
+    .platform { min-width: 0; background: #fff; border: 1px solid #dce5ef; border-radius: 1.15rem; padding: clamp(1rem, 4vw, 2rem); }
     h2 { font-size: 1.45rem; letter-spacing: -.025em; color: #0c2945; }
+    h3 { margin-top: 1.25rem; font-size: 1.1rem; color: #0c2945; }
+    [id] { scroll-margin-top: 1rem; }
     .status { margin-top: .35rem; color: #445b6f; }
-    .steps { margin: .75rem 0 1rem; padding-left: 1.6rem; }
-    .steps li::marker { font-weight: 700; }
-    .steps summary { width: fit-content; padding-block: .6rem; cursor: pointer; }
+    .steps { margin: 1rem 0 0; padding-left: 1.6rem; }
+    .steps li + li { margin-top: 1.25rem; }
+    .steps li::marker { font-weight: 700; color: #0c2945; }
+    .steps p { margin-top: .2rem; }
+    .help { margin-top: .75rem; padding-inline: .85rem; background: #f3f6fa; border-radius: .5rem; }
+    .help summary { padding-block: .65rem; font-weight: 600; cursor: pointer; }
+    .help p { padding-bottom: .75rem; }
     .email-address { overflow-wrap: anywhere; }
-    .download, .steps a { display: inline-block; min-height: 2.75rem; padding-block: .6rem; }
+    .download { display: inline-block; min-height: 2.75rem; padding-block: .6rem; font-weight: 600; }
     a { color: #0b5087; text-underline-offset: .2em; }
-    a:focus-visible { outline: 3px solid #0b5087; outline-offset: .2em; }
+    a:focus-visible, summary:focus-visible { outline: 3px solid #0b5087; outline-offset: .2em; }
     footer a { display: inline-block; padding-block: .65rem; }
     footer { padding-block: 1rem 2rem; font-size: .95rem; }
-    @media (min-width: 38rem) { .platforms { grid-template-columns: 1fr 1fr; } }
   </style>
 </head>
 <body>
@@ -60,34 +67,65 @@
     <div class="intro">
       <div class="wrap">
         <h1>Instalar LEXOL</h1>
-        <p>Descarga para los compañeros del centro.</p>
+        <p>Abre esta guía en el móvil en el que vas a usar la app.</p>
+        <nav class="guide-links" aria-label="Ir a las instrucciones">
+          <a href="#android">Tengo Android</a>
+          <a href="#iphone">Tengo iPhone</a>
+          <a href="#acceso">Ya he instalado LEXOL</a>
+        </nav>
       </div>
     </div>
     <div class="wrap platforms">
       <section class="platform" aria-labelledby="iphone">
         <h2 id="iphone">iPhone</h2>
         <a class="download" href="https://apps.apple.com/es/app/lexol/id6836850666">Descargar LEXOL en el App Store</a>
+        <p>Cuando termine la descarga, abre la app y sigue los pasos de <a href="#acceso">primer acceso a LEXOL</a>.</p>
       </section>
       <section class="platform" aria-labelledby="android">
         <h2 id="android">Android</h2>
-        <p class="status">La prueba cerrada está disponible en España. Usa la misma cuenta de Google Play en los tres pasos.</p>
+        <p class="status">La prueba cerrada está disponible en España. Usa la misma cuenta de Google para unirte al grupo, aceptar la prueba e instalar LEXOL.</p>
+        <p class="status">Si ya aceptaste la prueba en Google Play, <a href="#instalar-android">ve directamente al paso 5</a>.</p>
+        <details class="help">
+          <summary>¿Te aparece «Contenido no disponible» en Grupos de Google?</summary>
+          <p>Para unirte, <a href="#unirse-al-grupo">envía el correo del paso 2</a>. Si ya respondiste al mensaje de confirmación de Google, <a href="#aceptar-la-prueba">abre la invitación del paso 4</a> con esa misma cuenta.</p>
+        </details>
         <ol class="steps">
           <li>
-            <a href="mailto:lexol-android%2Bsubscribe@googlegroups.com?subject=Alta%20en%20LEXOL&amp;body=Quiero%20unirme%20al%20grupo%20de%20LEXOL.">Unirme al grupo por correo</a>
-            <p>Comprueba que envías el mensaje desde la cuenta que usas en Google Play. Pulsa «Enviar» y responde al correo de confirmación de Grupos de Google antes de continuar.</p>
-            <details>
-              <summary>Si no se abre el correo</summary>
-              <p>Envía un mensaje a <span class="email-address">lexol-android+subscribe@googlegroups.com</span> desde esa misma cuenta.</p>
-            </details>
+            <strong>Comprueba qué cuenta usas en Play Store.</strong>
+            <p>Abre Play Store, toca tu foto de perfil y fíjate en el correo que aparece. Después vuelve a esta guía.</p>
           </li>
-          <li><a href="https://play.google.com/apps/testing/app.lexol.android">Aceptar la invitación a la prueba</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=app.lexol.android">Instalar LEXOL desde Google Play</a></li>
+          <li id="unirse-al-grupo">
+            <strong>Envía el correo para unirte al grupo.</strong>
+            <p>Pulsa el enlace de abajo. En el mensaje que se abre, comprueba que el remitente es el correo del paso 1 y pulsa <strong>Enviar</strong>.</p>
+            <a class="download" href="mailto:lexol-android%2Bsubscribe@googlegroups.com?subject=Alta%20en%20LEXOL&amp;body=Quiero%20unirme%20al%20grupo%20de%20LEXOL.">Unirme al grupo por correo</a>
+            <p>Si el enlace no abre tu correo, escribe desde esa cuenta a <span class="email-address">lexol-android+subscribe@googlegroups.com</span>.</p>
+          </li>
+          <li>
+            <strong>Responde al mensaje de Grupos de Google.</strong>
+            <p>Abre el correo de confirmación de Grupos de Google, pulsa <strong>Responder</strong> y envía la respuesta desde la misma cuenta. Después vuelve aquí.</p>
+          </li>
+          <li id="aceptar-la-prueba">
+            <strong>Acepta la prueba en Google Play.</strong>
+            <p>Abre la invitación con la cuenta del paso 1 y confirma en Google Play que quieres participar. Después vuelve aquí para instalar la app.</p>
+            <a class="download" href="https://play.google.com/apps/testing/app.lexol.android">Aceptar la invitación a la prueba</a>
+          </li>
+          <li id="instalar-android">
+            <strong>Instala LEXOL en tu móvil.</strong>
+            <p>Abre la ficha de LEXOL con el enlace de abajo y pulsa <strong>Instalar</strong>. Cuando termine, pulsa <strong>Abrir</strong>.</p>
+            <a class="download" href="https://play.google.com/store/apps/details?id=app.lexol.android">Instalar LEXOL desde Google Play</a>
+          </li>
         </ol>
-        <p class="status">Vuelve a esta página después de cada paso. Si ya participas en la prueba, puedes ir directamente al paso 3.</p>
       </section>
-      <section class="platform access" aria-labelledby="acceso">
-        <h2 id="acceso">Primer acceso</h2>
-        <p class="status">Abre LEXOL, pulsa «Crear cuenta» y confirma tu correo. En «Solicita tu acceso», escribe el código que has recibido en el campo «Código» y pulsa «Enviar solicitud». Un administrador revisará tu solicitud.</p>
+      <section class="platform" aria-labelledby="acceso">
+        <h2 id="acceso">Primer acceso a LEXOL</h2>
+        <p class="status"><strong>Si ya tienes una cuenta aprobada</strong>, abre LEXOL, pulsa <strong>Ya tengo cuenta</strong> e inicia sesión con tu correo y contraseña de LEXOL.</p>
+        <h3>Si es tu primera vez en LEXOL</h3>
+        <ol class="steps">
+          <li><strong>Crea tu cuenta.</strong> Abre LEXOL, pulsa <strong>Crear cuenta</strong> y rellena tu nombre y apellidos tal como figuran en el cuadrante, tu correo y una contraseña.</li>
+          <li><strong>Confirma tu correo en LEXOL.</strong> Abre el mensaje de verificación que te envía LEXOL. Pulsa el enlace del mensaje o introduce su código de verificación en la app.</li>
+          <li><strong>Envía tu solicitud de acceso.</strong> En <strong>Solicita tu acceso</strong>, escribe el código que te ha facilitado el administrador de LEXOL en el campo <strong>Código</strong> y pulsa <strong>Enviar solicitud</strong>.</li>
+          <li><strong>Entra cuando se apruebe tu solicitud.</strong> Un administrador revisará el alta. Una vez aprobada, vuelve a abrir LEXOL e inicia sesión si te lo pide.</li>
+        </ol>
       </section>
     </div>
   </main>
