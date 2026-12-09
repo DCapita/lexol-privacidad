@@ -1,0 +1,325 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  color: #152b3e;
+  background: #f3f6fa;
+  --navy: #0c2945;
+  --green: #086c57;
+  --mint: #bcf6dc;
+  --rule: #d7e2e8;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, p, figure { margin: 0; }
+a { color: #0a5576; text-underline-offset: .2em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #087f9b; outline-offset: 4px; }
+[id] { scroll-margin-top: 1rem; }
+.wrap { width: min(calc(100% - 2rem), 60rem); margin-inline: auto; }
+.skip { position: absolute; z-index: 2; left: 1rem; top: .5rem; padding: .6rem 1rem; background: white; }
+.skip:not(:focus) { clip-path: inset(50%); height: 1px; width: 1px; overflow: hidden; }
+
+.mast { background: white; }
+.mast-inner, .brand { display: flex; align-items: center; }
+.mast-inner { min-height: 3.75rem; justify-content: space-between; gap: 1rem; }
+.brand { gap: .55rem; color: #07335a; font-size: 1.2rem; font-weight: 800; letter-spacing: .08em; text-decoration: none; }
+.brand svg { width: 1.9rem; height: 1.9rem; }
+.back, .guide-footer a { padding-block: .7rem; font-size: .94rem; }
+.hero { position: relative; overflow: hidden; isolation: isolate; background: var(--navy); color: white; }
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0 max(-22vw, -16rem) 0 42%;
+  opacity: .46;
+  background: repeating-radial-gradient(circle at 73% 80%, transparent 0 2.9rem, #28607a 2.94rem 3rem, transparent 3.05rem 5.2rem);
+  mask-image: linear-gradient(90deg, transparent, black 64%);
+}
+.hero-inner { padding-block: clamp(2.2rem, 5vw, 4rem); }
+h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.055em; line-height: 1.02; text-wrap: balance; }
+.hero p { max-width: 37rem; margin-top: .9rem; color: #e1eef7; font-size: clamp(1rem, 2vw, 1.13rem); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: .65rem 1rem; align-items: center; margin-top: 1.45rem; }
+.hero-actions a { display: inline-flex; min-height: 2.75rem; align-items: center; justify-content: center; font-weight: 650; }
+.hero-actions a:focus-visible { outline-color: white; }
+.jump { padding: .55rem .95rem; border-radius: .55rem; background: var(--mint); color: #0b342d; text-decoration: none; }
+.jump:hover { background: #d4ffe9; }
+.pdf { padding-inline: .05rem; color: white; }
+.guide-tools { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.2rem; padding-block: 1.15rem; }
+.legend { display: flex; align-items: center; gap: .7rem; color: #385363; font-size: .95rem; }
+.legend-key { flex: 0 0 1.35rem; height: 1.05rem; border: 2px dashed var(--green); border-radius: .25rem; background: #edfff6; }
+.contents { color: #124563; font-size: .96rem; }
+.contents summary { padding: .1rem .15rem; font-weight: 650; cursor: pointer; }
+.contents ol { margin: .55rem 0 0; padding-left: 1.8rem; }
+.contents a { display: inline-block; padding-block: .3rem; }
+
+.steps { display: grid; gap: 1rem; }
+.step {
+  display: grid;
+  align-items: center;
+  gap: clamp(1rem, 3.2vw, 2.3rem);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  padding: clamp(1rem, 3.4vw, 2.1rem);
+  background: white;
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+}
+.step:target { border-color: #3a8776; }
+.step-copy { min-width: 0; }
+.step-label { margin-bottom: .35rem; color: #07695a; font-size: .89rem; font-weight: 730; }
+.step h2 { color: var(--navy); font-size: clamp(1.45rem, 3vw, 2.12rem); line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
+.step-copy > p:not(.step-label) { margin-top: .7rem; }
+.step-copy strong { font-weight: 720; }
+.step-copy .step-note { padding-left: .75rem; border-left: 3px solid #88b9af; color: #355565; }
+.step-copy a:not(.action-link) { font-weight: 600; }
+.action-link { display: inline-block; margin-top: .85rem; padding: .55rem .9rem; min-height: 2.75rem; border-radius: .5rem; background: #103c57; color: white; font-weight: 650; text-decoration: none; }
+.action-link:hover { background: #16516e; }
+.step-copy, .screen { overflow-wrap: anywhere; }
+.screen {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 13.25rem;
+  padding: clamp(.85rem, 2.4vw, 1.45rem);
+  background: #ecf4f4;
+  border-radius: .8rem;
+}
+.screen-inner {
+  width: 100%;
+  max-width: 21rem;
+  min-width: 0;
+  border: 1px solid #c5d3dc;
+  border-radius: .75rem;
+  background: white;
+  box-shadow: 0 .25rem .75rem #17364612;
+  line-height: 1.35;
+  color: #25313b;
+  font-family: Roboto, system-ui, sans-serif;
+}
+.screen .target {
+  outline: 3px dashed var(--green);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #d9ffec;
+}
+.guide-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem 1rem; padding-block: 1.25rem 1.75rem; }
+.print-web { display: none; }
+
+@media (max-width: 45.99rem) {
+  .step { grid-template-columns: minmax(0, 1fr); }
+  .screen { min-height: 0; }
+  .guide-tools { display: block; }
+  .contents { margin-top: .5rem; }
+  .contents summary { padding-block: .48rem; }
+}
+@media (max-width: 23rem) {
+  .wrap { width: calc(100% - 1.35rem); }
+  .step { padding: .9rem; }
+  .hero-actions { gap: .35rem .8rem; }
+}
+
+/* Controles de Google Play y Gmail. */
+.android-ui {
+  --android-ink: #202124;
+  --android-muted: #505761;
+  --android-line: #dde2e8;
+  --android-blue: #0b57d0;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: .75rem;
+  background: #fff;
+  color: var(--android-ink);
+  font: 400 .96rem/1.35 Roboto, system-ui, sans-serif;
+  text-align: left;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.android-ui *, .android-ui *::before, .android-ui *::after { box-sizing: border-box; }
+.android-address { overflow-wrap: anywhere; }
+.android-ui .toolbar, .android-ui .browser-bar {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  min-height: 3.3rem;
+  padding: .4rem .8rem;
+}
+.android-ui .gmail-toolbar, .android-ui .browser-bar { background: #edf2fb; }
+.android-ui .play-toolbar { border-bottom: 1px solid var(--android-line); }
+.android-ui .ui-title { flex: 1; min-width: 0; font-size: 1.03rem; font-weight: 550; }
+.android-ui .back-icon, .android-ui .more-icon { flex: none; line-height: 1; }
+.android-ui .back-icon { font-size: 1.4rem; }
+.android-ui .more-icon { font-size: 1.22rem; }
+.android-ui .play-mark {
+  flex: none;
+  display: inline-block;
+  width: 1.35rem;
+  height: 1.5rem;
+  background: conic-gradient(from 25deg at 54% 50%, #f9bc15 0deg 92deg, #ea4335 92deg 195deg, #4285f4 195deg 250deg, #34a853 250deg 360deg);
+  clip-path: polygon(3% 1%, 98% 50%, 3% 99%);
+}
+.android-ui .avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.45rem;
+  height: 2.45rem;
+  border-radius: 50%;
+  background: #e4e6f8;
+}
+.android-ui .profile-shape { position: relative; width: 1.38rem; height: 1.44rem; }
+.android-ui .profile-shape::before, .android-ui .profile-shape::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #56638c;
+}
+.android-ui .profile-shape::before { top: 0; width: .63rem; height: .63rem; border-radius: 50%; }
+.android-ui .profile-shape::after { bottom: 0; width: 1.28rem; height: .69rem; border-radius: 90% 90% 30% 30%; }
+.android-ui .play-tabs { display: flex; flex-wrap: wrap; gap: .9rem; padding: 0 .85rem; color: var(--android-muted); }
+.android-ui .play-tabs > span { padding: .65rem 0 .5rem; }
+.android-ui .selected-tab { border-bottom: 3px solid var(--android-blue); color: var(--android-blue); font-weight: 650; }
+.android-ui .gmail-send {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.45rem;
+  height: 2.25rem;
+  border-radius: .6rem;
+  color: #174e97;
+}
+.android-ui .paper-plane {
+  width: 1.32rem;
+  height: 1.15rem;
+  background: currentColor;
+  clip-path: polygon(1% 0, 100% 50%, 1% 100%, 7% 60%, 66% 50%, 7% 40%);
+}
+.android-ui .field {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  gap: .42rem;
+  align-items: baseline;
+  padding: .48rem .85rem;
+  border-bottom: 1px solid var(--android-line);
+}
+.android-ui .ui-label, .android-ui .test-caption { color: var(--android-muted); }
+.android-ui .mail-subject, .android-ui .mail-body { padding: .55rem .85rem; }
+.android-ui .mail-subject { font-weight: 600; }
+.android-ui .mail-body { padding-top: .1rem; padding-bottom: .85rem; color: var(--android-muted); }
+.android-ui .mail-reading { padding: .75rem .85rem .5rem; }
+.android-ui .message-subject { font-size: 1.08rem; font-weight: 600; }
+.android-ui .sender-name { margin-top: .4rem; font-weight: 550; }
+.android-ui .soft-line { width: 80%; height: .29rem; margin-top: .55rem; border-radius: 1rem; background: #e0e5eb; }
+.android-ui .short-line { width: 58%; margin-top: .35rem; }
+.android-ui .reply-actions { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; padding: .65rem .85rem .8rem; }
+.android-ui .reply-button {
+  display: inline-flex;
+  align-items: center;
+  gap: .28rem;
+  min-height: 2.3rem;
+  padding: .25rem .65rem;
+  border-radius: 2rem;
+  color: #30455f;
+  font-weight: 550;
+}
+.android-ui .reply-button:not(.target) { border: 1px solid #788491; }
+.android-ui .reply-icon {
+  display: inline-block;
+  width: 18px;
+  height: 20px;
+  background: currentColor;
+  clip-path: path("M7 3L0 9.5L7 16V12C11 12 14.5 13.5 18 17C17 11 13.5 7.5 7 7Z");
+}
+.android-ui .forward-icon { transform: scaleX(-1); }
+.android-ui .site-address { flex: 1; min-width: 0; padding: .35rem .65rem; border-radius: 1.5rem; background: #fff; }
+.android-ui .store-body { padding: .9rem; }
+.android-ui .store-brand, .android-ui .app-listing { display: flex; align-items: center; gap: .6rem; }
+.android-ui .store-brand { margin-bottom: .65rem; color: var(--android-muted); font-weight: 550; }
+.android-ui .app-name { font-size: 1.32rem; font-weight: 650; letter-spacing: -.015em; }
+.android-ui .ui-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  min-height: 2.5rem;
+  margin-top: .85rem;
+  padding: .42rem .95rem;
+  border-radius: 2rem;
+  background: var(--android-blue);
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+}
+.android-ui .store-install { display: flex; width: 100%; }
+.android-ui .store-icon { display: block; flex: none; width: 2.9rem; height: 2.9rem; object-fit: contain; }
+.screen-sequence { gap: .75rem; }
+.account-example { display: grid; padding: .65rem .9rem; }
+.account-caption { margin-bottom: .35rem; color: #53606d; font-size: .82rem; }
+.group-example-bar { display: flex; align-items: center; gap: .75rem; padding: .65rem .85rem; border-bottom: 1px solid #e1e4e6; }
+.group-example-bar small { display: block; color: #4a555e; font-size: .79rem; }
+.group-back { display: grid; width: 1.8rem; height: 1.8rem; place-items: center; border-radius: .3rem; }
+.group-back::after {
+  content: "";
+  width: 1.2rem;
+  height: 1.2rem;
+  background: #293238;
+  clip-path: polygon(0 50%, 44% 6%, 54% 16%, 26% 43%, 100% 43%, 100% 57%, 26% 57%, 54% 84%, 44% 94%);
+}
+.group-example-message { display: flex; justify-content: center; align-items: center; gap: .4rem; padding: .65rem .35rem; font-weight: 580; }
+.group-alert { display: grid; width: 1.1rem; height: 1.1rem; place-items: center; border: 1.5px solid #7d858a; border-radius: 50%; color: #5b6369; font-size: .8rem; line-height: 1; }
+
+/* Primer acceso a LEXOL. */
+#abrir-lexol .screen-inner,
+#pedir-acceso .screen-inner { background: #f5f6fa; }
+.lx-preview { display: flex; flex-direction: column; min-width: 0; gap: .45rem; padding: 1rem; text-align: left; font-family: system-ui, sans-serif; line-height: 1.25; color: #171b2a; }
+.lx-radar { display: block; width: 2.4rem; height: 2.4rem; color: #00224c; }
+.lx-wordmark { font-weight: 850; font-size: 1.4rem; letter-spacing: .08em; color: #00224c; }
+.lx-tagline { font-size: .96rem; font-weight: 750; }
+.lx-welcome-actions { display: grid; gap: .45rem; margin-top: .75rem; }
+.lx-button { display: block; padding: .6rem .45rem; border-radius: .6rem; color: #fff; background: #00224c; font-size: .86rem; font-weight: 700; text-align: center; }
+.lx-secondary { color: #00224c; background: #e5f3fa; }
+.lx-app-title { font-size: 1.13rem; font-weight: 800; }
+.lx-mode { display: grid; grid-template-columns: 1.3fr 1fr; gap: .15rem; align-items: stretch; margin: .25rem 0; padding: .18rem; border-radius: .5rem; background: #e5e8ef; font-size: .71rem; font-weight: 600; text-align: center; }
+.lx-mode > span { display: grid; place-items: center; padding: .25rem; }
+.lx-mode-active { border-radius: .35rem; background: #fff; color: #00224c; }
+.lx-field-label { color: #424a5a; font-size: .8rem; font-weight: 650; }
+.lx-code-field { display: flex; align-items: center; min-height: 2.1rem; margin-bottom: .35rem; padding-inline: .5rem; border: 1px solid #aeb8c6; border-radius: .5rem; background: #fff; }
+.lx-redaction { width: 45%; height: .48rem; border-radius: .2rem; background: #8d99a7; }
+
+@page { size: 112mm 196mm; margin: 8mm; }
+@media print {
+  :root, body { background: white; color: var(--navy); }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .mast, .hero, .skip, .guide-tools, .guide-footer { display: none; }
+  .wrap, .guide-body { width: auto; margin: 0; }
+  .steps { display: block; }
+  .step, .step:target {
+    display: block;
+    break-after: page;
+    break-inside: avoid;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    font-size: 11pt;
+    line-height: 1.38;
+  }
+  .step:last-child { break-after: auto; }
+  .step::before {
+    display: block;
+    content: "LEXOL  ·  Guía visual de Android";
+    padding-bottom: 2.5mm;
+    margin-bottom: 4mm;
+    border-bottom: .4mm solid #b5cdd1;
+    font-size: 10pt;
+    font-weight: 700;
+    color: #174b62;
+  }
+  .step-label { font-size: 10pt; margin-bottom: 1.2mm; }
+  .step h2 { font-size: 20pt; line-height: 1.08; }
+  .step-copy > p:not(.step-label) { margin-top: 2.2mm; }
+  .action-link { min-height: 0; margin-top: 2.5mm; padding: 1.5mm 2.5mm; }
+  .screen { display: grid; min-height: 0; margin: 4mm 0 0; padding: 4mm; }
+  .screen-inner { max-width: 21rem; box-shadow: none; }
+  .print-web { display: flex; justify-content: space-between; gap: 3mm; align-items: center; padding-top: 3mm; font-size: 9pt; color: #385363; }
+  .print-web > span { display: flex; align-items: center; gap: 1.6mm; }
+  .print-web .legend-key { width: 5mm; height: 3mm; flex-basis: 5mm; }
+}
