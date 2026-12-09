@@ -23,7 +23,6 @@
     .brand svg { width: 2rem; height: 2rem; flex: none; }
     .intro { padding-block: clamp(2rem, 6vw, 4rem); background: #0c2945; color: white; }
     h1 { font-size: clamp(2.25rem, 7vw, 3.75rem); line-height: 1.05; letter-spacing: -.045em; }
-    .intro p { margin-top: .75rem; color: #e4edf7; font-size: 1.1rem; }
     .guide-links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: .75rem; }
     .guide-links a { display: inline-block; padding-block: .65rem; color: white; }
     .guide-links a:focus-visible { outline-color: white; }
@@ -33,6 +32,12 @@
     h3 { margin-top: 1.25rem; font-size: 1.1rem; color: #0c2945; }
     [id] { scroll-margin-top: 1rem; }
     .status { margin-top: .35rem; color: #445b6f; }
+    .android-actions { display: grid; gap: .5rem; margin: 1rem 0; padding: 0; list-style: none; }
+    .android-actions a { display: block; height: 100%; padding: .6rem .8rem; background: #f3f6fa; border: 1px solid #dce5ef; border-radius: .5rem; font-weight: 650; text-decoration: none; }
+    .android-actions span { display: block; color: #445b6f; font-size: .9rem; font-weight: 500; }
+    .android-actions strong { text-decoration: underline; text-underline-offset: .2em; }
+    .android-notes p + p { margin-top: .65rem; }
+    @media (min-width: 43rem) { .android-actions { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
     .steps { margin: 1rem 0 0; padding-left: 1.6rem; }
     .steps li + li { margin-top: 1.25rem; }
     .steps li::marker { font-weight: 700; color: #0c2945; }
@@ -67,62 +72,44 @@
     <div class="intro">
       <div class="wrap">
         <h1>Instalar LEXOL</h1>
-        <p>Si ya aceptaste la prueba de Android, Google Play te ofrece la última versión disponible para tu móvil.</p>
         <nav class="guide-links" aria-label="Instalación y acceso">
-          <a href="https://play.google.com/store/apps/details?id=app.lexol.android">Instalar o actualizar en Android</a>
-          <a href="#android">Primera vez en Android</a>
-          <a href="#iphone">Tengo iPhone</a>
-          <a href="#acceso">Ya he instalado LEXOL</a>
+          <a href="#android">Android</a>
+          <a href="#iphone">iPhone</a>
+          <a href="#acceso">Primer acceso a LEXOL</a>
         </nav>
       </div>
     </div>
     <div class="wrap platforms">
+      <section class="platform" aria-labelledby="android">
+        <h2 id="android">Android</h2>
+        <p class="status">La primera vez, sigue los tres pasos con la misma cuenta de Google. Para ver qué correo usas en Play Store, toca tu foto de perfil.</p>
+        <ol class="android-actions" role="list" aria-label="Pasos para instalar LEXOL en Android">
+          <li id="unirse-al-grupo">
+            <a href="mailto:lexol-android%2Bsubscribe@googlegroups.com?subject=Alta%20en%20LEXOL&amp;body=Quiero%20unirme%20al%20grupo%20de%20LEXOL."><span>1. Es mi primera vez</span><strong>Unirme al grupo por correo</strong></a>
+          </li>
+          <li id="aceptar-la-prueba">
+            <a href="https://play.google.com/apps/testing/app.lexol.android"><span>2. Ya estoy en el grupo</span><strong>Aceptar la prueba en Google Play</strong></a>
+          </li>
+          <li id="instalar-android">
+            <a href="https://play.google.com/store/apps/details?id=app.lexol.android"><span>3. Ya acepté la prueba</span><strong>Instalar o actualizar LEXOL</strong></a>
+          </li>
+        </ol>
+        <div class="android-notes">
+          <p id="confirmar-el-grupo">En el paso 1, <strong>envía el correo</strong> desde tu cuenta de Play Store. Cuando llegue la confirmación de Grupos de Google, abre el mensaje original, toca <strong>Responder</strong> al pie y pulsa <strong>Enviar</strong> sin cambiar el destinatario. <a href="./guia-android/#responder">Ver dónde responder en Gmail</a>.</p>
+          <p>En la invitación del paso 2, acepta participar con la cuenta del grupo. Puedes seguir el enlace de descarga que te ofrezca Google o abrir la ficha del paso 3.</p>
+          <p>En la ficha, pulsa <strong>Instalar</strong> la primera vez o <strong>Actualizar</strong> si hay una versión nueva para tu móvil. Si está al día, pulsa <strong>Abrir</strong>.</p>
+        </div>
+        <details class="help">
+          <summary>Ayuda con el correo del grupo</summary>
+          <p>Si el primer paso no abre tu correo, envía un mensaje desde tu cuenta de Play Store a <span class="email-address">lexol-android+subscribe@googlegroups.com</span>.</p>
+          <p>Si al pulsar el enlace del correo ves «Contenido no disponible», vuelve al mensaje original y <a href="#confirmar-el-grupo">responde desde allí</a>. Si Google indica que tu solicitud está pendiente de aprobación, espera a que el grupo la acepte antes del paso 2.</p>
+        </details>
+        <a class="download" href="./guia-android/">Ver la guía visual de Android paso a paso</a>
+      </section>
       <section class="platform" aria-labelledby="iphone">
         <h2 id="iphone">iPhone</h2>
         <a class="download" href="https://apps.apple.com/es/app/lexol/id6836850666">Descargar LEXOL en el App Store</a>
         <p>Cuando termine la descarga, abre la app y sigue los pasos de <a href="#acceso">primer acceso a LEXOL</a>.</p>
-      </section>
-      <section class="platform" aria-labelledby="android">
-        <h2 id="android">Android</h2>
-        <p class="status">¿Ya aceptaste la prueba en Google Play? Abre la ficha con esa cuenta.</p>
-        <a class="download" href="https://play.google.com/store/apps/details?id=app.lexol.android">Instalar o actualizar LEXOL</a>
-        <p class="status">La primera vez, únete al grupo y acepta la invitación a la prueba de Android en España con la misma cuenta de Google.</p>
-        <p><a class="download" href="https://play.google.com/apps/testing/app.lexol.android">Ya estoy en el grupo · Aceptar la prueba en Google Play</a></p>
-        <p><a class="download" href="./guia-android/">Ver la guía visual de Android paso a paso</a></p>
-        <details class="help">
-          <summary>¿Te aparece «Contenido no disponible» en Grupos de Google?</summary>
-          <p>Si viste ese aviso al abrir el enlace del correo de confirmación, vuelve a Gmail. Abre el mensaje original de Grupos de Google y <a href="#confirmar-el-grupo">responde como indica el paso 3</a>.</p>
-          <p>¿Ya respondiste al correo? Si Google indica que tu solicitud está pendiente de aprobación, espera a que el grupo la acepte. En caso contrario, <a href="#aceptar-la-prueba">abre la invitación del paso 4</a> con tu cuenta de Google Play.</p>
-          <p>Si todavía no has solicitado unirte al grupo, <a href="#unirse-al-grupo">envía el correo del paso 2</a>.</p>
-        </details>
-        <ol class="steps">
-          <li>
-            <strong>Comprueba qué cuenta usas en Play Store.</strong>
-            <p>Abre Play Store, toca tu foto de perfil y fíjate en el correo que aparece. Después vuelve a esta guía.</p>
-          </li>
-          <li id="unirse-al-grupo">
-            <strong>Envía el correo para unirte al grupo.</strong>
-            <p>Pulsa el enlace de abajo. En el mensaje que se abre, comprueba que el remitente es el correo del paso 1 y pulsa <strong>Enviar</strong>.</p>
-            <a class="download" href="mailto:lexol-android%2Bsubscribe@googlegroups.com?subject=Alta%20en%20LEXOL&amp;body=Quiero%20unirme%20al%20grupo%20de%20LEXOL.">Unirme al grupo por correo</a>
-            <p>Si el enlace no abre tu correo, escribe desde esa cuenta a <span class="email-address">lexol-android+subscribe@googlegroups.com</span>.</p>
-          </li>
-          <li id="confirmar-el-grupo">
-            <strong>Responde al mensaje de Grupos de Google.</strong>
-            <p>Abre el correo original de confirmación de Grupos de Google. Si has abierto el enlace del mensaje, vuelve a ese correo.</p>
-            <p>En Gmail, toca el botón <strong>Responder</strong> al pie del mensaje. Deja el destinatario que aparece automáticamente y pulsa <strong>Enviar</strong> desde la misma cuenta que usas en Google Play. Después vuelve a esta guía.</p>
-            <p><a href="./guia-android/#responder">Ver dónde pulsar en Gmail</a></p>
-          </li>
-          <li id="aceptar-la-prueba">
-            <strong>Acepta la prueba en Google Play.</strong>
-            <p>Abre la invitación con la cuenta del grupo y acepta participar. Toca el enlace de descarga si Google Play lo muestra. También puedes usar la ficha de LEXOL del paso 5.</p>
-            <a class="download" href="https://play.google.com/apps/testing/app.lexol.android">Aceptar la invitación a la prueba</a>
-          </li>
-          <li id="instalar-android">
-            <strong>Instala o actualiza LEXOL.</strong>
-            <p>En Play Store, pulsa <strong>Instalar</strong> la primera vez o <strong>Actualizar</strong> si hay una versión nueva para tu móvil. Si la app está al día, pulsa <strong>Abrir</strong>.</p>
-            <a class="download" href="https://play.google.com/store/apps/details?id=app.lexol.android">Abrir la ficha de LEXOL en Google Play</a>
-          </li>
-        </ol>
       </section>
       <section class="platform" aria-labelledby="acceso">
         <h2 id="acceso">Primer acceso a LEXOL</h2>
