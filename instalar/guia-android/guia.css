@@ -109,7 +109,7 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   .hero-actions { gap: .35rem .8rem; }
 }
 
-/* Controles de Google Play y Gmail. */
+/* Controles de Grupos de Google y Google Play. */
 .android-ui {
   --android-ink: #202124;
   --android-muted: #505761;
@@ -127,7 +127,6 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   print-color-adjust: exact;
 }
 .android-ui *, .android-ui *::before, .android-ui *::after { box-sizing: border-box; }
-.android-address { overflow-wrap: anywhere; }
 .android-ui .toolbar, .android-ui .browser-bar {
   display: flex;
   align-items: center;
@@ -135,7 +134,7 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   min-height: 3.3rem;
   padding: .4rem .8rem;
 }
-.android-ui .gmail-toolbar, .android-ui .browser-bar { background: #edf2fb; }
+.android-ui .browser-bar { background: #edf2fb; }
 .android-ui .play-toolbar { border-bottom: 1px solid var(--android-line); }
 .android-ui .ui-title { flex: 1; min-width: 0; font-size: 1.03rem; font-weight: 550; }
 .android-ui .back-icon, .android-ui .more-icon { flex: none; line-height: 1; }
@@ -149,55 +148,7 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   background: conic-gradient(from 25deg at 54% 50%, #f9bc15 0deg 92deg, #ea4335 92deg 195deg, #4285f4 195deg 250deg, #34a853 250deg 360deg);
   clip-path: polygon(3% 1%, 98% 50%, 3% 99%);
 }
-.android-ui .gmail-send {
-  flex: none;
-  display: grid;
-  place-items: center;
-  width: 2.45rem;
-  height: 2.25rem;
-  border-radius: .6rem;
-  color: #174e97;
-}
-.android-ui .paper-plane {
-  width: 1.32rem;
-  height: 1.15rem;
-  background: currentColor;
-  clip-path: polygon(1% 0, 100% 50%, 1% 100%, 7% 60%, 66% 50%, 7% 40%);
-}
-.android-ui .field {
-  display: grid;
-  grid-template-columns: 2.25rem minmax(0, 1fr);
-  gap: .42rem;
-  align-items: baseline;
-  padding: .48rem .85rem;
-  border-bottom: 1px solid var(--android-line);
-}
-.android-ui .ui-label, .android-ui .test-caption { color: var(--android-muted); }
-.android-ui .mail-reading { padding: .75rem .85rem .5rem; }
-.android-ui .message-subject { font-size: 1.08rem; font-weight: 600; }
-.android-ui .sender-name { margin-top: .4rem; font-weight: 550; }
-.android-ui .soft-line { width: 80%; height: .29rem; margin-top: .55rem; border-radius: 1rem; background: #e0e5eb; }
-.android-ui .short-line { width: 58%; margin-top: .35rem; }
-.android-ui .reply-actions { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; padding: .65rem .85rem .8rem; }
-.android-ui .reply-button {
-  display: inline-flex;
-  align-items: center;
-  gap: .28rem;
-  min-height: 2.3rem;
-  padding: .25rem .65rem;
-  border-radius: 2rem;
-  color: #30455f;
-  font-weight: 550;
-}
-.android-ui .reply-button:not(.target) { border: 1px solid #788491; }
-.android-ui .reply-icon {
-  display: inline-block;
-  width: 18px;
-  height: 20px;
-  background: currentColor;
-  clip-path: path("M7 3L0 9.5L7 16V12C11 12 14.5 13.5 18 17C17 11 13.5 7.5 7 7Z");
-}
-.android-ui .forward-icon { transform: scaleX(-1); }
+.android-ui .test-caption { color: var(--android-muted); }
 .android-ui .site-address { flex: 1; min-width: 0; padding: .35rem .65rem; border-radius: 1.5rem; background: #fff; }
 .android-ui .store-body { padding: .9rem; }
 .android-ui .store-brand, .android-ui .app-listing { display: flex; align-items: center; gap: .6rem; }
@@ -219,7 +170,6 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
 }
 .android-ui .store-install { display: flex; width: 100%; }
 .android-ui .store-icon { display: block; flex: none; width: 2.9rem; height: 2.9rem; object-fit: contain; }
-.screen-sequence { gap: .75rem; }
 @page { size: A5; margin: 11mm; }
 @media print {
   :root, body { background: white; color: var(--navy); }
