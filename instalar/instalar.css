@@ -36,28 +36,43 @@ h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.045em; line-heig
   mask-image: linear-gradient(225deg, #000, transparent 80%); pointer-events: none;
 }
 .android h2 + p { color: #d3e6ee; margin-top: .55rem; }
-.actions { list-style: none; counter-reset: step; padding: 0; margin-block: 1.2rem .6rem; }
-.actions li { counter-increment: step; border-top: 1px solid #436172; }
-.actions li:last-child { border-bottom: 1px solid #436172; }
-.actions a {
-  display: grid; grid-template-columns: 2rem 1fr auto; column-gap: .85rem;
-  align-items: start; text-decoration: none; padding: 1rem .15rem; border-radius: .25rem;
+.step-rail {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .3rem;
+  margin-top: 1.05rem; scroll-margin-top: .5rem;
 }
-.actions a::before {
-  content: counter(step); grid-row: span 2; display: grid; place-items: center;
-  width: 2rem; height: 2rem; border-radius: 50%; color: #b7f4ec;
-  background: #204e60; font: 650 .95rem/1 ui-monospace, monospace;
+.step-rail a {
+  justify-content: center; flex-wrap: wrap; gap: .35rem; padding: .3rem;
+  border-bottom: 2px solid #4d7180; color: #d3e6ee;
 }
-.actions a::after, .store-button::after {
+.step-rail a[aria-current] { border-color: #a4efdf; color: white; font-weight: 750; }
+.step-rail span { font-size: .8em; }
+.step-panel {
+  margin-top: 1rem; padding: clamp(.85rem, 3vw, 1.3rem); color: #183347;
+  background: #f7fbfa; border-radius: 1rem; overflow-wrap: break-word;
+}
+.step-panel h3 { margin: 0; font-size: clamp(1.3rem, 3vw, 1.65rem); line-height: 1.15; letter-spacing: -.035em; }
+.step-panel p { margin-block: .65rem; }
+.step-panel p:last-child { margin-bottom: 0; }
+.step-action, .step-next, .skip-step {
+  display: flex; justify-content: center; align-items: center; min-height: 44px;
+  text-align: center; font-weight: 650; border-radius: .7rem;
+}
+.step-action, .step-next { padding: .6rem .8rem; text-decoration: none; }
+.step-action { margin-top: .9rem; color: white; background: #124e50; }
+.step-action:hover { background: #0e4042; }
+.step-next { gap: .45rem; margin-top: .45rem; background: #e1efec; color: #163f41; }
+.step-next:hover { background: #d2e7e2; }
+.step-panel details { margin-top: .75rem; border-top: 1px solid #d5e0df; font-size: .93rem; }
+.step-panel summary { cursor: pointer; min-height: 44px; padding-block: .65rem; font-weight: 620; }
+.step-panel details p { margin: 0 0 .65rem; }
+.skip-step { font-size: .92rem; color: #234f59; }
+.step-panel :is(a, summary):focus-visible { outline: 3px solid #007391; outline-offset: 2px; }
+.store-button::after {
   content: ""; width: .43rem; height: .43rem; border: solid currentColor; border-width: 2px 2px 0 0;
   transform: rotate(45deg);
 }
-.actions a::after { grid-column: 3; grid-row: 1; align-self: center; color: #a4e7e1; margin-right: .25rem; }
-.actions strong { grid-column: 2; font-size: 1.12rem; }
-.actions a > span { grid-column: 2; grid-row: 2; color: #c9dde6; font-size: .94rem; margin-top: .2rem; }
-.actions a:hover strong, .visual-link:hover { text-decoration: underline; }
-.android a:focus-visible { outline-color: #9ee7db; }
-.visual-link { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; align-self: flex-start; margin-top: auto; color: #b5ede5; font-weight: 650; }
+.step-rail a:focus-visible, .visual-link:focus-visible { outline-color: #9ee7db; }
+.visual-link { display: inline-flex; align-items: center; gap: .65rem; min-height: 44px; align-self: flex-start; margin-top: .45rem; color: #b5ede5; font-weight: 650; }
 .iphone { background: #d8eee8; }
 .store-button { display: inline-flex; align-items: center; gap: .75rem; min-height: 44px; margin-top: 1rem; padding: .65rem 1rem; background: #163d39; color: #fff; border-radius: .7rem; font-weight: 650; text-decoration: none; }
 .store-button:hover { background: #24554c; }
@@ -82,5 +97,4 @@ footer { display: flex; justify-content: flex-end; color: #47606d; padding-block
 @media (max-width: 25rem) {
   .shell { width: calc(100% - 1.4rem); }
   .mast { min-height: 3.75rem; }
-  .actions a { column-gap: .55rem; }
 }
