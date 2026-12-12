@@ -44,11 +44,11 @@
 
   const listing = document.getElementById('abrir-play-store');
   if (navigator.userAgentData?.platform === 'Android' || /Android/i.test(navigator.userAgent)) {
-    const fallback = new URL(listing.href);
-    const packageId = fallback.searchParams.get('id');
+    const packageId = new URL(listing.href).searchParams.get('id');
+    const fallback = document.getElementById('ficha-web').href;
     listing.href = 'intent://details?id=' + encodeURIComponent(packageId) +
       '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' +
-      encodeURIComponent(fallback.href) + ';end';
+      encodeURIComponent(fallback) + ';end';
   }
   if (/iPad|iPhone|iPod/.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
