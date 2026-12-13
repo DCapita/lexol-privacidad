@@ -10,7 +10,7 @@
   <link rel="icon" href="./guia-android/lexol.png">
   <link rel="stylesheet" href="./instalar.css?v=2">
   <script src="./invitacion.js" defer></script>
-  <script src="./android.js?v=2" defer></script>
+  <script src="./android.js?v=3" defer></script>
 </head>
 <body>
   <div class="shell">
@@ -46,25 +46,22 @@
           </section>
           <section class="step-panel" id="aceptar-la-prueba" aria-labelledby="prueba-titulo" data-step="2">
             <h3 id="prueba-titulo" tabindex="-1">Acepta la prueba de Google Play</h3>
-            <p>Elige la cuenta con la que te uniste al grupo y pulsa <strong>Convertirme en tester</strong> o <strong>Become a tester</strong>. Cuando Google confirme que ya participas, vuelve aquí.</p>
+            <p>Elige la cuenta del grupo y pulsa <strong>Convertirme en tester</strong> o <strong>Become a tester</strong>. Si Google dice que ya eres tester o te ofrece salir del programa, ya estás inscrito. Vuelve aquí para instalar LEXOL.</p>
             <a class="step-action" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fplay.google.com%2Fapps%2Ftesting%2Fapp.lexol.android" target="_blank" rel="noopener noreferrer">Abrir la invitación de Google Play</a>
             <a class="step-next" href="#instalar-android" data-go="3">Ya soy tester · Continuar <span aria-hidden="true">→</span></a>
             <details>
               <summary>Google dice que la prueba no está disponible</summary>
-              <p>Comprueba en <a href="#unirse-al-grupo" data-go="1">el paso del grupo</a> que eres miembro con esa cuenta. Después vuelve a abrir la invitación. Si Google dice que ya eres tester, continúa aunque allí no veas el enlace de descarga.</p>
+              <p>En <a href="#unirse-al-grupo" data-go="1">el grupo de LEXOL</a>, comprueba si esa cuenta ya es miembro. Si ves <strong>Unirse al grupo</strong>, únete y después acepta la invitación. Si ya eres miembro y Google Play sigue diciendo que la prueba no está disponible, comunica ese aviso a quien te invitó.</p>
             </details>
           </section>
           <section class="step-panel" id="instalar-android" aria-labelledby="instalar-titulo" data-step="3">
             <h3 id="instalar-titulo" tabindex="-1">Instala LEXOL en tu móvil</h3>
             <p>En Play Store, pulsa <strong>Instalar</strong> y después <strong>Abrir</strong>. Si ya tienes LEXOL, verás <strong>Actualizar</strong> o <strong>Abrir</strong>.</p>
             <a class="step-action" id="abrir-play-store" href="https://play.google.com/store/apps/details?id=app.lexol.android">Abrir LEXOL en Play Store</a>
-            <a class="skip-step" id="ficha-web" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dapp.lexol.android" target="_blank" rel="noopener noreferrer">Abrir la ficha en el navegador</a>
             <details>
-              <summary>La ficha no se abre o dice «Sin conexión»</summary>
-              <p>Abre la app <strong>Play Store</strong> y toca tu foto. Selecciona la cuenta que aceptó la prueba, vuelve aquí y toca de nuevo <strong>Abrir LEXOL en Play Store</strong>.</p>
-              <p>Si el botón no abre la tienda, abre esta guía en Chrome y toca <strong>Abrir la ficha en el navegador</strong>. Elige la misma cuenta.</p>
-              <p><strong>La web muestra LEXOL, pero la tienda sigue fallando.</strong> Mantén pulsado el icono de Play Store. En <strong>Información de la aplicación → Almacenamiento y caché</strong>, toca <strong>Borrar caché</strong>. Abre la ficha de nuevo.</p>
-              <p><strong>La ficha tampoco aparece en la web.</strong> <a href="#aceptar-la-prueba" data-go="2">Comprueba que Google te reconoce como tester</a>. Tras una actualización, Google Play puede tardar unas horas. Si el problema continúa, envía a quien te invitó el aviso exacto y el modelo del móvil. Puedes seguir inscrito mientras se revisa.</p>
+              <summary>Play Store dice «Elemento no encontrado» o «Sin conexión»</summary>
+              <p><strong>Google ya me confirmó que soy tester.</strong> Si Play Store usa la cuenta que aceptó la prueba, mantén tu inscripción y dile a quien te invitó qué aviso aparece y a qué hora lo viste. Si envías una captura, tapa tu correo. Si Play Store muestra otra cuenta, toca tu foto, selecciona la cuenta de la prueba y abre LEXOL desde el botón de arriba.</p>
+              <p><strong>Quiero comprobar si estoy inscrito.</strong> <a id="ver-inscripcion" href="https://play.google.com/apps/testing/app.lexol.android" target="_blank" rel="noopener noreferrer">Ver mi inscripción en Google Play</a>. Usa la cuenta que aparece al tocar tu foto en Play Store. Si Google te ofrece <strong>Convertirme en tester</strong>, acepta y abre la descarga. Si te ofrece <strong>Salir del programa</strong> o <strong>Leave the program</strong>, tu alta ya está confirmada.</p>
             </details>
             <a class="skip-step" href="#acceso">Ya la he instalado · Primer acceso</a>
           </section>
