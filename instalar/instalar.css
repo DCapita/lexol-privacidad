@@ -65,6 +65,14 @@ h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.045em; line-heig
 .step-panel details { margin-top: .75rem; border-top: 1px solid #d5e0df; font-size: .93rem; }
 .step-panel summary { cursor: pointer; min-height: 44px; padding-block: .65rem; font-weight: 620; }
 .step-panel details p { margin: 0 0 .65rem; }
+#ayuda-play { scroll-margin-block-start: 1rem; }
+#ver-inscripcion, .play-url { margin-bottom: .85rem; }
+.play-url code {
+  display: block; padding: .65rem; background: #e9f1f3; border-radius: .55rem;
+  overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; font-size: .88rem;
+}
+.play-url button { width: 100%; font: inherit; font-weight: 650; border: 0; cursor: pointer; }
+#estado-play:not(:empty) { display: block; margin-top: .5rem; color: #155654; }
 .skip-step { font-size: .92rem; color: #234f59; }
 .step-panel :is(a, summary):focus-visible { outline: 3px solid #007391; outline-offset: 2px; }
 .store-button::after {
