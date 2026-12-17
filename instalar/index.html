@@ -8,9 +8,9 @@
   <meta name="theme-color" content="#eef3f6">
   <title>Instalar LEXOL</title>
   <link rel="icon" href="./guia-android/lexol.png">
-  <link rel="stylesheet" href="./instalar.css?v=3">
+  <link rel="stylesheet" href="./instalar.css?v=4">
   <script src="./invitacion.js" defer></script>
-  <script src="./android.js?v=4" defer></script>
+  <script src="./android.js?v=5" defer></script>
 </head>
 <body>
   <div class="shell">
@@ -27,50 +27,41 @@
       <div class="cards">
         <section class="card android" id="android" aria-labelledby="android-title">
           <h2 id="android-title">Android</h2>
-          <p>Usa en los tres pasos la cuenta que aparece al tocar tu foto en la app Play Store.</p>
+          <p>Abre esta guía en Chrome. Usa la misma cuenta de Google que aparece al tocar tu foto en Play Store.</p>
           <nav class="step-rail" aria-label="Pasos para instalar en Android" hidden>
             <a href="#unirse-al-grupo" data-go="1"><span>1</span> Grupo</a>
-            <a href="#aceptar-la-prueba" data-go="2"><span>2</span> Prueba</a>
-            <a href="#instalar-android" data-go="3"><span>3</span> Instalar</a>
+            <a href="#aceptar-la-prueba" data-go="2"><span>2</span> Google Play</a>
           </nav>
           <section class="step-panel" id="unirse-al-grupo" aria-labelledby="grupo-titulo" data-step="1">
             <h3 id="grupo-titulo" tabindex="-1">Únete al grupo de LEXOL</h3>
-            <p id="confirmar-el-grupo">Elige tu cuenta, pulsa <strong>Unirse al grupo</strong> y confirma. Después vuelve a esta guía.</p>
+            <p id="confirmar-el-grupo">Elige tu cuenta, pulsa <strong>Unirse al grupo</strong> y confirma. Vuelve aquí para abrir la invitación.</p>
             <a class="step-action" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fgroups.google.com%2Fg%2Flexol-android%2Fabout" target="_blank" rel="noopener noreferrer">Abrir el grupo de LEXOL</a>
             <a class="step-next" href="#aceptar-la-prueba" data-go="2">Ya estoy en el grupo · Continuar <span aria-hidden="true">→</span></a>
+            <a class="skip-step" href="https://play.google.com/apps/testing/app.lexol.android" target="_blank" rel="noopener noreferrer">Ya soy tester · Abrir la prueba web</a>
             <details>
               <summary>El grupo dice «Contenido no disponible»</summary>
               <p>Si has abierto el enlace desde WhatsApp u otra app, abre esta guía en Chrome. En el selector de Google, elige la cuenta de Play Store. Si ya ves <strong>Salir del grupo</strong>, eres miembro y puedes continuar.</p>
             </details>
-            <a class="skip-step" href="#instalar-android" data-go="3">Ya soy tester · Ir a instalar</a>
           </section>
           <section class="step-panel" id="aceptar-la-prueba" aria-labelledby="prueba-titulo" data-step="2">
-            <h3 id="prueba-titulo" tabindex="-1">Acepta la prueba de Google Play</h3>
-            <p>Elige la cuenta del grupo y pulsa <strong>Convertirme en tester</strong> o <strong>Become a tester</strong>. Si Google dice que ya eres tester o te ofrece salir del programa, ya estás inscrito. Vuelve aquí para instalar LEXOL.</p>
-            <a class="step-action" href="https://accounts.google.com/AccountChooser?continue=https%3A%2F%2Fplay.google.com%2Fapps%2Ftesting%2Fapp.lexol.android" target="_blank" rel="noopener noreferrer">Abrir la invitación de Google Play</a>
-            <a class="step-next" href="#instalar-android" data-go="3">Ya soy tester · Continuar <span aria-hidden="true">→</span></a>
+            <h3 id="prueba-titulo" tabindex="-1"><span id="instalar-android">Instala o actualiza LEXOL</span></h3>
+            <p>Abre la invitación con la cuenta del grupo. Si es tu primera vez, pulsa <strong>Convertirme en tester</strong> o <strong>Become a tester</strong>.</p>
+            <p>Cuando Google confirme que eres tester, pulsa el <strong>enlace de descarga en esa misma página</strong>. En Play Store, elige <strong>Instalar</strong> o <strong>Actualizar</strong>.</p>
+            <a class="step-action" id="prueba-web" href="https://play.google.com/apps/testing/app.lexol.android" target="_blank" rel="noopener noreferrer">Abrir la prueba en la web</a>
             <details>
               <summary>Google dice que la prueba no está disponible</summary>
               <p>En <a href="#unirse-al-grupo" data-go="1">el grupo de LEXOL</a>, comprueba si esa cuenta ya es miembro. Si ves <strong>Unirse al grupo</strong>, únete y después acepta la invitación. Si ya eres miembro y Google Play sigue diciendo que la prueba no está disponible, comunica ese aviso a quien te invitó.</p>
             </details>
-          </section>
-          <section class="step-panel" id="instalar-android" aria-labelledby="instalar-titulo" data-step="3">
-            <h3 id="instalar-titulo" tabindex="-1">Instala LEXOL en tu móvil</h3>
-            <p>En Play Store, toca tu foto y selecciona la cuenta que aceptó la prueba. Vuelve aquí, abre la ficha y pulsa <strong>Instalar</strong> o <strong>Actualizar</strong>.</p>
-            <a class="step-action" id="abrir-play-store" href="https://play.google.com/store/apps/details?id=app.lexol.android">Abrir LEXOL en Play Store</a>
             <details id="ayuda-play">
-              <summary>Play Store dice «Elemento no encontrado» o «Sin conexión»</summary>
-              <p><strong>1. Comprueba tu alta.</strong> Unirte al grupo es solo el primer paso. Abre la invitación con la cuenta de Play Store.</p>
-              <a class="step-next" id="ver-inscripcion" href="https://play.google.com/apps/testing/app.lexol.android" target="_blank" rel="noopener noreferrer">Ver mi inscripción en Google Play</a>
-              <p>Si ves <strong>Convertirme en tester</strong>, pulsa para aceptar. Si ves <strong>Salir del programa</strong> o <strong>Leave the program</strong>, ya eres tester. No pulses ese botón, mantén tu inscripción. Si la prueba no está disponible, <a href="#unirse-al-grupo" data-go="1">comprueba el grupo</a>.</p>
-              <p><strong>2. Prueba la ficha en la web.</strong> Copia esta dirección. En Chrome abre una pestaña, activa <strong>⋮ → Vista para ordenador</strong> y pega la dirección en la barra superior. Elige la misma cuenta en Google Play.</p>
+              <summary>Soy tester y no veo la descarga o me sale un error</summary>
+              <p>Si ves «Salir del programa» o «Leave the program», ya estás inscrito. Mantén tu inscripción.</p>
+              <p>Copia el enlace de la prueba y pégalo en la barra de Chrome. Comprueba que has elegido la misma cuenta en el navegador, en el grupo y en Play Store.</p>
               <div class="play-url">
-                <code id="direccion-play">https://play.google.com/store/apps/details?id=app.lexol.android</code>
-                <button class="step-next" id="copiar-play" type="button" hidden>Copiar dirección de Google Play</button>
+                <code id="direccion-play">https://play.google.com/apps/testing/app.lexol.android</code>
+                <button class="step-next" id="copiar-play" type="button" hidden>Copiar enlace de la prueba</button>
                 <span id="estado-play" role="status"></span>
               </div>
-              <p>Si aparece <strong>Instalar</strong>, selecciona tu móvil. Si Chrome vuelve a abrir la tienda, puedes pegar la dirección en un ordenador con esa misma cuenta.</p>
-              <p>Si sigue fallando, indica a quien te invitó qué ves en la invitación, si la ficha abre en la web y qué aviso aparece al elegir el móvil. Tapa tu correo en las capturas.</p>
+              <p>Si falta el enlace de descarga o aparece «Elemento no encontrado» o «Sin conexión», avisa a quien te invitó. Indica en qué pantalla ocurre y tapa tu correo si envías una captura.</p>
             </details>
             <a class="skip-step" href="#acceso">Ya la he instalado · Primer acceso</a>
           </section>

@@ -37,7 +37,7 @@ h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.045em; line-heig
 }
 .android h2 + p { color: #d3e6ee; margin-top: .55rem; }
 .step-rail {
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .3rem;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem;
   margin-top: 1.05rem; scroll-margin-top: .5rem;
 }
 .step-rail a {
@@ -66,7 +66,7 @@ h2 { font-size: clamp(1.65rem, 3vw, 2.25rem); letter-spacing: -.045em; line-heig
 .step-panel summary { cursor: pointer; min-height: 44px; padding-block: .65rem; font-weight: 620; }
 .step-panel details p { margin: 0 0 .65rem; }
 #ayuda-play { scroll-margin-block-start: 1rem; }
-#ver-inscripcion, .play-url { margin-bottom: .85rem; }
+.play-url { margin-bottom: .85rem; }
 .play-url code {
   display: block; padding: .65rem; background: #e9f1f3; border-radius: .55rem;
   overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; font-size: .88rem;

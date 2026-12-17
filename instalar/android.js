@@ -44,9 +44,8 @@
   }
   window.addEventListener('hashchange', () => followLink());
 
-  const listing = document.getElementById('abrir-play-store');
-  // Copy the ordinary HTTPS listing, never the Android intent or a private invitation.
-  const webAddress = listing.href;
+  // Use only the web opt-in URL, without the private LEXOL invitation fragment.
+  const webAddress = document.getElementById('prueba-web').href;
   const copy = document.getElementById('copiar-play');
   const address = document.getElementById('direccion-play');
   const status = document.getElementById('estado-play');
@@ -65,14 +64,6 @@
       status.textContent = 'Mantén pulsada la dirección y elige Copiar.';
     }
   });
-  if (navigator.userAgentData?.platform === 'Android' || /Android/i.test(navigator.userAgent)) {
-    const packageId = new URL(listing.href).searchParams.get('id');
-    const fallback = new URL('https://accounts.google.com/AccountChooser');
-    fallback.searchParams.set('continue', listing.href);
-    listing.href = 'intent://details?id=' + encodeURIComponent(packageId) +
-      '#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=' +
-      encodeURIComponent(fallback.href) + ';end';
-  }
   if (/iPad|iPhone|iPod/.test(navigator.userAgent) ||
       (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) {
     android.before(document.getElementById('iphone'));

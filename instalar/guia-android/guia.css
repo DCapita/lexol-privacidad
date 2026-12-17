@@ -62,8 +62,6 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
 .step-label { margin-bottom: .35rem; color: #07695a; font-size: .89rem; font-weight: 730; }
 .step h2 { color: var(--navy); font-size: clamp(1.45rem, 3vw, 2.12rem); line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
 .step-copy > p:not(.step-label) { margin-top: .7rem; }
-.store-states { margin: .85rem 0 0; padding-left: 1.25rem; }
-.store-states li + li { margin-top: .25rem; }
 .step-copy strong { font-weight: 720; }
 .step-copy .step-note { padding-left: .75rem; border-left: 3px solid #88b9af; color: #355565; }
 .step-copy a:not(.action-link) { font-weight: 600; }
@@ -127,7 +125,7 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   print-color-adjust: exact;
 }
 .android-ui *, .android-ui *::before, .android-ui *::after { box-sizing: border-box; }
-.android-ui .toolbar, .android-ui .browser-bar {
+.android-ui .browser-bar {
   display: flex;
   align-items: center;
   gap: .55rem;
@@ -135,8 +133,6 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   padding: .4rem .8rem;
 }
 .android-ui .browser-bar { background: #edf2fb; }
-.android-ui .play-toolbar { border-bottom: 1px solid var(--android-line); }
-.android-ui .ui-title { flex: 1; min-width: 0; font-size: 1.03rem; font-weight: 550; }
 .android-ui .back-icon, .android-ui .more-icon { flex: none; line-height: 1; }
 .android-ui .back-icon { font-size: 1.4rem; }
 .android-ui .more-icon { font-size: 1.22rem; }
@@ -151,7 +147,7 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
 .android-ui .test-caption { color: var(--android-muted); }
 .android-ui .site-address { flex: 1; min-width: 0; padding: .35rem .65rem; border-radius: 1.5rem; background: #fff; }
 .android-ui .store-body { padding: .9rem; }
-.android-ui .store-brand, .android-ui .app-listing { display: flex; align-items: center; gap: .6rem; }
+.android-ui .store-brand { display: flex; align-items: center; gap: .6rem; }
 .android-ui .store-brand { margin-bottom: .65rem; color: var(--android-muted); font-weight: 550; }
 .android-ui .app-name { font-size: 1.32rem; font-weight: 650; letter-spacing: -.015em; }
 .android-ui .ui-button {
@@ -168,8 +164,11 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   font-weight: 600;
   text-align: center;
 }
-.android-ui .store-install { display: flex; width: 100%; }
-.android-ui .store-icon { display: block; flex: none; width: 2.9rem; height: 2.9rem; object-fit: contain; }
+.android-ui .enrolled { margin-top: 1.2rem; padding-top: .8rem; border-top: 1px solid var(--android-line); }
+.android-ui .download-link {
+  display: inline-block; margin-top: .65rem; padding: .2rem .4rem; border-radius: .25rem;
+  color: var(--android-blue); font-weight: 600; text-decoration: underline;
+}
 @page { size: A5; margin: 11mm; }
 @media print {
   :root, body { background: white; color: var(--navy); }
@@ -202,13 +201,16 @@ h1 { max-width: 16ch; font-size: clamp(2.45rem, 7vw, 4.2rem); letter-spacing: -.
   .step h2 { font-size: 20pt; line-height: 1.08; }
   .step-copy > p:not(.step-label) { margin-top: 2.2mm; }
   .action-link { min-height: 0; margin-top: 2.5mm; padding: 1.5mm 2.5mm; }
-  .action-link[href^="https://"]::after {
+  .action-link::after {
     display: block;
     content: attr(href);
     margin-top: 1mm;
     font-size: 8.5pt;
     font-weight: 400;
   }
+  #cuenta .action-link::after { content: "https://groups.google.com/g/lexol-android/about"; }
+  .android-ui { font-size: 10pt; }
+  .android-ui .browser-bar { min-height: 0; padding-block: .2rem; }
   .screen { display: grid; min-height: 0; margin: 4mm 0 0; padding: 4mm; }
   .screen-inner { max-width: 21rem; box-shadow: none; }
   .print-web { display: flex; justify-content: space-between; gap: 3mm; align-items: center; padding-top: 3mm; font-size: 9pt; color: #385363; }
